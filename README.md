@@ -108,5 +108,4 @@ For more accurate performance measurements, run the project in `Release` mode in
 
 ## Authors
 
-- Ali Elhelisy - 220303928
-- Mazen Mohamed - 220303940
+- Ali Elhelisy
